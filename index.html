@@ -1,0 +1,1622 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ديلاتي | Delati — حلويات شرقية وغربية فاخرة</title>
+<meta name="description" content="ديلاتي - محل حلويات فاخر يقدم أشهى الحلويات الشرقية والغربية." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@300;400;500;600;700&family=Tajawal:wght@300;400;500;700;900&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --gold:#c9a24a;
+    --gold-soft:#d9b86a;
+    --gold-deep:#a07e2e;
+    --bg:#f7efe1;
+    --bg-deep:#efe3cc;
+    --surface:#fffdf8;
+    --surface-2:#fff;
+    --ink:#1f140d;
+    --ink-soft:#5a3826;
+    --choco:#3a2418;
+    --border:rgba(201,162,74,.2);
+    --border-strong:rgba(201,162,74,.4);
+    --shadow: 0 18px 40px -18px rgba(58,36,24,.35);
+    --shadow-lg: 0 30px 60px -20px rgba(58,36,24,.4);
+    --grad-hero: radial-gradient(ellipse at 80% 20%, rgba(201,162,74,.18) 0%, transparent 55%), radial-gradient(ellipse at 20% 80%, rgba(58,36,24,.08) 0%, transparent 50%), linear-gradient(180deg, #f7efe1 0%, #efe3cc 100%);
+    --grad-dark-section: linear-gradient(135deg, #3a2418 0%, #2a1810 100%);
+  }
+  [data-theme="dark"]{
+    --bg:#13100c;
+    --bg-deep:#0d0a07;
+    --surface:#1c1813;
+    --surface-2:#221d17;
+    --ink:#f7efe1;
+    --ink-soft:#c5b69a;
+    --choco:#f7efe1;
+    --border:rgba(201,162,74,.18);
+    --border-strong:rgba(201,162,74,.35);
+    --shadow: 0 18px 40px -18px rgba(0,0,0,.6);
+    --shadow-lg: 0 30px 60px -20px rgba(0,0,0,.7);
+    --grad-hero: radial-gradient(ellipse at 80% 20%, rgba(201,162,74,.15) 0%, transparent 55%), radial-gradient(ellipse at 20% 80%, rgba(0,0,0,.3) 0%, transparent 50%), linear-gradient(180deg, #13100c 0%, #0d0a07 100%);
+    --grad-dark-section: linear-gradient(135deg, #0a0805 0%, #15100a 100%);
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Tajawal', sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.7;
+    overflow-x:hidden;
+    transition: background .5s ease, color .5s ease;
+  }
+  html[lang="en"] body, html[lang="sv"] body{font-family:'Inter', sans-serif}
+  h1,h2,h3,h4{font-family:'Amiri', serif; font-weight:700; letter-spacing:-.5px}
+  html[lang="en"] h1, html[lang="en"] h2, html[lang="en"] h3, html[lang="en"] h4,
+  html[lang="sv"] h1, html[lang="sv"] h2, html[lang="sv"] h3, html[lang="sv"] h4{
+    font-family:'Playfair Display', serif;
+  }
+  .en-deco{font-family:'Cormorant Garamond', serif; letter-spacing:2px; text-transform:uppercase; font-weight:500}
+
+  /* ---------- Top bar ---------- */
+  .topbar{
+    background:var(--choco);
+    color:var(--bg);
+    font-size:.85rem;
+    padding:.55rem 1rem;
+    text-align:center;
+    letter-spacing:.5px;
+  }
+  [data-theme="dark"] .topbar{background:#000; color:var(--gold-soft)}
+  .topbar span{color:var(--gold-soft); margin:0 .35rem}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:color-mix(in srgb, var(--bg) 92%, transparent);
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--border);
+    transition: background .5s ease;
+  }
+  .nav{
+    max-width:1280px; margin:0 auto;
+    display:flex; align-items:center; justify-content:space-between;
+    padding:1.1rem 2rem; gap:1rem;
+  }
+  .logo{display:flex; align-items:center; gap:.7rem; text-decoration:none; color:var(--ink)}
+  .logo-mark{
+    width:46px; height:46px; border-radius:50%;
+    background:linear-gradient(135deg, var(--gold) 0%, var(--gold-deep) 100%);
+    display:grid; place-items:center;
+    color:#fff; font-family:'Amiri',serif; font-size:1.6rem; font-weight:700;
+    box-shadow:0 6px 18px -6px rgba(201,162,74,.6);
+  }
+  html[lang="en"] .logo-mark, html[lang="sv"] .logo-mark{font-family:'Playfair Display', serif; font-size:1.4rem}
+  .logo-text{display:flex; flex-direction:column; line-height:1}
+  .logo-text .name{font-family:'Amiri',serif; font-size:1.5rem; color:var(--ink); font-weight:700}
+  html[lang="en"] .logo-text .name, html[lang="sv"] .logo-text .name{font-family:'Playfair Display', serif}
+  .logo-text .sub{font-family:'Cormorant Garamond',serif; font-size:.7rem; color:var(--gold-deep); margin-top:3px; letter-spacing:2px; text-transform:uppercase}
+
+  nav ul{list-style:none; display:flex; gap:2.2rem}
+  nav a{
+    text-decoration:none; color:var(--ink); font-weight:500; font-size:.95rem;
+    position:relative; padding:.3rem 0; transition:color .3s;
+  }
+  nav a:hover{color:var(--gold-deep)}
+  nav a::after{
+    content:''; position:absolute; bottom:-4px; right:0;
+    width:0; height:1.5px; background:var(--gold);
+    transition:width .35s ease;
+  }
+  html[lang="en"] nav a::after, html[lang="sv"] nav a::after{right:auto; left:0}
+  nav a:hover::after{width:100%}
+
+  .nav-actions{display:flex; align-items:center; gap:.6rem}
+  .icon-btn{
+    width:42px; height:42px; border-radius:50%;
+    background:var(--surface); border:1px solid var(--border);
+    color:var(--ink); cursor:pointer;
+    display:grid; place-items:center;
+    transition: all .3s ease;
+    font-size:1.1rem;
+  }
+  .icon-btn:hover{
+    background:var(--gold); color:#fff; border-color:var(--gold);
+    transform: translateY(-2px) rotate(15deg);
+  }
+  .lang-wrap{position:relative}
+  .lang-menu{
+    position:absolute; top:calc(100% + 8px); inset-inline-end:0;
+    background:var(--surface); border:1px solid var(--border);
+    border-radius:10px; padding:.4rem; min-width:130px;
+    box-shadow:var(--shadow); opacity:0; pointer-events:none;
+    transform: translateY(-8px); transition: all .25s ease;
+    z-index:60;
+  }
+  .lang-menu.open{opacity:1; pointer-events:auto; transform:none}
+  .lang-menu button{
+    width:100%; padding:.55rem .8rem; border:none; background:transparent;
+    cursor:pointer; text-align:start; color:var(--ink); font-size:.9rem;
+    border-radius:6px; display:flex; align-items:center; gap:.6rem;
+    font-family:inherit;
+  }
+  .lang-menu button:hover{background:color-mix(in srgb, var(--gold) 15%, transparent)}
+  .lang-menu button.active{background:var(--gold); color:#fff}
+  .flag{width:22px; height:16px; border-radius:2px; overflow:hidden; flex-shrink:0; box-shadow:0 0 0 1px var(--border)}
+
+  .btn{
+    display:inline-block; padding:.85rem 2rem; border:none; cursor:pointer;
+    font-family:inherit; font-weight:500; font-size:.95rem;
+    text-decoration:none; transition:all .35s ease;
+    border-radius:3px; letter-spacing:.5px;
+  }
+  .btn-gold{
+    background:linear-gradient(135deg, var(--gold) 0%, var(--gold-deep) 100%);
+    color:#fff;
+    box-shadow:0 10px 25px -10px rgba(160,126,46,.65);
+  }
+  .btn-gold:hover{transform:translateY(-2px); box-shadow:0 14px 30px -10px rgba(160,126,46,.8)}
+  .btn-outline{
+    background:transparent; color:var(--ink);
+    border:1.5px solid var(--gold);
+  }
+  .btn-outline:hover{background:var(--gold); color:#fff}
+
+  .menu-toggle{display:none; background:none; border:none; cursor:pointer; padding:.5rem}
+  .menu-toggle span{display:block; width:26px; height:2px; background:var(--ink); margin:5px 0; transition:.3s}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative; min-height:90vh;
+    display:flex; align-items:center;
+    background: var(--grad-hero);
+    overflow:hidden;
+    transition: background .5s ease;
+  }
+  .hero-inner{
+    max-width:1280px; margin:0 auto;
+    padding:4rem 2rem;
+    display:grid; grid-template-columns:1.05fr 1fr; gap:4rem; align-items:center;
+    position:relative; z-index:2; width:100%;
+  }
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:.7rem;
+    color:var(--gold-deep); font-size:.85rem; letter-spacing:3px;
+    margin-bottom:1.5rem; font-family:'Cormorant Garamond',serif; font-weight:600;
+    text-transform:uppercase;
+  }
+  .eyebrow::before, .eyebrow::after{
+    content:''; width:30px; height:1px; background:var(--gold);
+  }
+  .hero-text h1{
+    font-size:clamp(2.6rem, 5vw, 4.6rem);
+    line-height:1.15;
+    color:var(--ink);
+    margin-bottom:1.5rem;
+  }
+  .accent{color:var(--gold-deep); font-style:italic}
+  .hero-text p.lead{
+    font-size:1.15rem; color:var(--ink-soft);
+    max-width:520px; margin-bottom:2.5rem;
+  }
+  .hero-actions{display:flex; gap:1rem; flex-wrap:wrap}
+
+  .hero-stats{
+    display:flex; gap:2.5rem; margin-top:3rem;
+    padding-top:2rem; border-top:1px solid var(--border-strong);
+  }
+  .stat .num{
+    font-family:'Amiri',serif; font-size:2rem; color:var(--gold-deep); font-weight:700;
+    line-height:1;
+  }
+  html[lang="en"] .stat .num, html[lang="sv"] .stat .num{font-family:'Playfair Display', serif}
+  .stat .lbl{font-size:.85rem; color:var(--ink-soft); margin-top:.3rem}
+
+  /* 3D hero canvas */
+  .hero-3d{
+    position:relative; height:560px;
+    display:grid; place-items:center;
+  }
+  #heroCanvas{
+    width:100%; height:100%;
+    cursor:grab;
+    filter: drop-shadow(0 30px 40px rgba(58,36,24,.3));
+  }
+  #heroCanvas:active{cursor:grabbing}
+  .badge-float{
+    position:absolute; background:var(--surface); padding:.85rem 1.2rem;
+    border-radius:50px; box-shadow:var(--shadow);
+    display:flex; align-items:center; gap:.7rem;
+    font-size:.85rem; font-weight:500; z-index:3;
+    border:1px solid var(--border);
+  }
+  .badge-float .ico{
+    width:36px; height:36px; border-radius:50%;
+    background:linear-gradient(135deg, var(--gold), var(--gold-deep));
+    display:grid; place-items:center; color:#fff; font-size:1rem;
+    flex-shrink:0;
+  }
+  .badge-float .t1{font-weight:700; color:var(--ink); font-size:.9rem}
+  .badge-float .t2{font-size:.72rem; color:var(--ink-soft)}
+  .badge-1{top:8%; right:5%; animation: floatBadge 5s ease-in-out infinite}
+  .badge-2{bottom:10%; left:5%; animation: floatBadge 6s ease-in-out infinite reverse}
+  .badge-3{top:48%; left:-2%; animation: floatBadge 5.5s ease-in-out infinite}
+  @keyframes floatBadge{
+    0%,100%{transform:translateY(0)}
+    50%{transform:translateY(-12px)}
+  }
+
+  /* ---------- Section base ---------- */
+  section{padding:7rem 2rem; position:relative}
+  .container{max-width:1280px; margin:0 auto}
+  .section-head{text-align:center; margin-bottom:4rem}
+  .section-head .eyebrow{justify-content:center}
+  .section-head h2{
+    font-size:clamp(2.2rem, 4vw, 3.4rem); color:var(--ink);
+    margin-bottom:1rem;
+  }
+  .section-head p{max-width:620px; margin:0 auto; color:var(--ink-soft); font-size:1.05rem}
+
+  /* ---------- About ---------- */
+  #about{background:var(--surface)}
+  .about-grid{
+    display:grid; grid-template-columns:1fr 1.2fr; gap:5rem; align-items:center;
+  }
+  .about-img-wrap{
+    position:relative; perspective:1200px;
+  }
+  .about-img{
+    aspect-ratio:4/5; border-radius:6px; overflow:hidden;
+    box-shadow:var(--shadow-lg);
+    transform-style:preserve-3d;
+    transition: transform .8s cubic-bezier(.2,.8,.2,1);
+    position:relative;
+  }
+  .about-img:hover{transform: rotateY(-8deg) rotateX(4deg)}
+  .about-img img{width:100%; height:100%; object-fit:cover; display:block}
+  .about-img::after{
+    content:''; position:absolute; inset:0;
+    background:linear-gradient(180deg, transparent 50%, rgba(58,36,24,.35) 100%);
+    pointer-events:none;
+  }
+  .estd{
+    position:absolute; bottom:30px; left:50%; transform:translateX(-50%);
+    background:var(--surface); padding:.8rem 2rem; border-radius:50px;
+    box-shadow:var(--shadow); font-family:'Cormorant Garamond',serif;
+    color:var(--gold-deep); letter-spacing:3px; font-size:.85rem;
+    white-space:nowrap; z-index:2;
+  }
+  .about-text h2{
+    font-size:clamp(2rem, 3.5vw, 3rem); color:var(--ink); margin-bottom:1.5rem;
+    line-height:1.2;
+  }
+  .about-text > p{color:var(--ink-soft); margin-bottom:1.2rem; font-size:1.05rem}
+  .about-features{
+    margin-top:2.5rem;
+    display:grid; grid-template-columns:1fr 1fr; gap:1.5rem;
+  }
+  .feat{display:flex; gap:1rem; align-items:flex-start}
+  .feat .ico{
+    flex:0 0 48px; width:48px; height:48px; border-radius:50%;
+    background:linear-gradient(135deg, var(--bg), var(--bg-deep));
+    border:1px solid var(--gold-soft);
+    display:grid; place-items:center; color:var(--gold-deep); font-size:1.3rem;
+  }
+  .feat h4{font-size:1.05rem; color:var(--ink); margin-bottom:.3rem}
+  .feat p{font-size:.9rem; color:var(--ink-soft); line-height:1.5}
+
+  /* ---------- Menu ---------- */
+  #menu{background:var(--bg)}
+  .cat-tabs{
+    display:flex; justify-content:center; gap:.6rem; margin-bottom:3rem; flex-wrap:wrap;
+  }
+  .tab{
+    padding:.7rem 1.6rem; border:1.5px solid var(--border); border-radius:50px;
+    background:transparent; cursor:pointer; font-family:inherit;
+    font-size:.95rem; color:var(--ink-soft); transition:all .3s;
+    font-weight:500;
+  }
+  .tab.active{background:var(--choco); color:var(--bg); border-color:var(--choco)}
+  [data-theme="dark"] .tab.active{background:var(--gold); color:#000; border-color:var(--gold)}
+  .tab:hover:not(.active){border-color:var(--gold); color:var(--gold-deep)}
+
+  .menu-grid{
+    display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+    gap:2rem;
+    perspective:1500px;
+  }
+  .item{
+    background:var(--surface); border-radius:8px; overflow:hidden;
+    transition:all .5s cubic-bezier(.2,.8,.2,1);
+    cursor:pointer;
+    border:1px solid var(--border);
+    display:flex; flex-direction:column;
+    transform-style:preserve-3d;
+    will-change: transform;
+  }
+  .item:hover{
+    transform: translateY(-10px) rotateX(4deg) rotateY(-3deg);
+    box-shadow:var(--shadow-lg);
+    border-color:var(--gold-soft);
+  }
+  .item-img{
+    height:240px; position:relative; overflow:hidden;
+    background:linear-gradient(135deg, var(--bg-deep), var(--bg));
+  }
+  .item-img img{
+    width:100%; height:100%; object-fit:cover; display:block;
+    transition: transform .8s ease;
+  }
+  .item:hover .item-img img{transform:scale(1.08)}
+  .item-img .tag{
+    position:absolute; top:1rem; inset-inline-end:1rem;
+    background:var(--gold); color:#fff; padding:.3rem .8rem;
+    border-radius:50px; font-size:.75rem; font-weight:600;
+    z-index:2;
+    box-shadow:0 4px 12px rgba(201,162,74,.5);
+  }
+  .item-body{padding:1.5rem; flex:1; display:flex; flex-direction:column}
+  .item-body h3{font-size:1.4rem; color:var(--ink); margin-bottom:.4rem}
+  .item-body .desc{font-size:.9rem; color:var(--ink-soft); margin-bottom:1rem; flex:1}
+  .item-foot{
+    display:flex; justify-content:space-between; align-items:center;
+    padding-top:1rem; border-top:1px dashed var(--border-strong);
+  }
+  .price{font-family:'Amiri',serif; color:var(--gold-deep); font-size:1.4rem; font-weight:700}
+  html[lang="en"] .price, html[lang="sv"] .price{font-family:'Playfair Display', serif}
+  .price small{font-size:.75rem; color:var(--ink-soft); font-weight:400}
+  .add-btn{
+    background:var(--bg); border:1px solid var(--gold-soft); color:var(--gold-deep);
+    width:36px; height:36px; border-radius:50%; cursor:pointer;
+    font-size:1.2rem; transition:all .3s;
+  }
+  .add-btn:hover{background:var(--gold); color:#fff; transform:rotate(90deg) scale(1.1)}
+
+  /* ---------- Showcase ---------- */
+  .showcase{
+    background: var(--grad-dark-section);
+    color:#f7efe1; position:relative; overflow:hidden;
+    transition: background .5s ease;
+  }
+  .showcase::before{
+    content:''; position:absolute; top:-100px; right:-100px;
+    width:400px; height:400px; border-radius:50%;
+    background:radial-gradient(circle, rgba(201,162,74,.15), transparent 70%);
+  }
+  .showcase::after{
+    content:''; position:absolute; bottom:-100px; left:-100px;
+    width:400px; height:400px; border-radius:50%;
+    background:radial-gradient(circle, rgba(201,162,74,.1), transparent 70%);
+  }
+  .showcase .section-head h2{color:#f7efe1}
+  .showcase .section-head p{color:rgba(247,239,225,.7)}
+  .showcase .section-head .eyebrow{color:var(--gold-soft)}
+
+  .showcase-grid{
+    display:grid; grid-template-columns:repeat(3, 1fr); gap:2rem;
+    position:relative; z-index:2;
+    perspective:1500px;
+  }
+  .show-card{
+    background:rgba(255,253,248,.04);
+    border:1px solid rgba(201,162,74,.2);
+    border-radius:8px; padding:2.5rem 2rem; text-align:center;
+    transition:all .5s cubic-bezier(.2,.8,.2,1);
+    backdrop-filter:blur(8px);
+    transform-style: preserve-3d;
+  }
+  .show-card:hover{
+    background:rgba(255,253,248,.08);
+    transform: translateY(-8px) rotateX(5deg);
+    border-color:var(--gold);
+    box-shadow: 0 30px 50px -20px rgba(0,0,0,.5);
+  }
+  .show-card .num{
+    font-family:'Cormorant Garamond',serif; font-size:3rem; color:var(--gold);
+    font-style:italic; font-weight:600; line-height:1; margin-bottom:.5rem;
+  }
+  .show-card h3{font-size:1.4rem; color:#f7efe1; margin-bottom:.8rem}
+  .show-card p{color:rgba(247,239,225,.65); font-size:.95rem}
+
+  /* ---------- Gallery ---------- */
+  #gallery{background:var(--surface)}
+  .gallery-grid{
+    display:grid; grid-template-columns:repeat(4, 1fr); grid-auto-rows:180px;
+    gap:1rem;
+    perspective:1500px;
+  }
+  .g{
+    border-radius:6px; overflow:hidden; cursor:pointer; position:relative;
+    transition:transform .5s cubic-bezier(.2,.8,.2,1);
+    transform-style:preserve-3d;
+  }
+  .g img{width:100%; height:100%; object-fit:cover; display:block; transition:transform .8s ease}
+  .g:hover{transform:scale(1.03) translateZ(20px); z-index:2}
+  .g:hover img{transform:scale(1.1)}
+  .g::after{
+    content:''; position:absolute; inset:0;
+    background:linear-gradient(180deg, transparent 40%, rgba(58,36,24,.6) 100%);
+    opacity:.5; transition:opacity .3s;
+  }
+  .g:hover::after{opacity:0}
+  .g1{grid-column:span 2; grid-row:span 2}
+  .g6{grid-column:span 2}
+
+  /* ---------- Reviews ---------- */
+  #reviews{background:var(--bg-deep); position:relative; overflow:hidden}
+  #reviews::before{
+    content:'"'; position:absolute; top:5%; right:5%;
+    font-family:'Amiri',serif; font-size:25rem; color:rgba(201,162,74,.08);
+    line-height:1; pointer-events:none;
+  }
+  .reviews-grid{
+    display:grid; grid-template-columns:repeat(3, 1fr); gap:2rem; position:relative;
+    perspective:1500px;
+  }
+  .review{
+    background:var(--surface); padding:2.5rem 2rem; border-radius:8px;
+    border-top:3px solid var(--gold);
+    box-shadow:var(--shadow);
+    transition:all .5s cubic-bezier(.2,.8,.2,1);
+    transform-style:preserve-3d;
+  }
+  .review:hover{transform: translateY(-8px) rotateY(-3deg); box-shadow:var(--shadow-lg)}
+  .stars{color:var(--gold); margin-bottom:1rem; letter-spacing:3px}
+  .review p{color:var(--ink-soft); font-size:1rem; margin-bottom:1.5rem; font-style:italic; line-height:1.8}
+  .reviewer{display:flex; align-items:center; gap:1rem; padding-top:1.2rem; border-top:1px solid var(--border)}
+  .avatar{
+    width:48px; height:48px; border-radius:50%;
+    background:linear-gradient(135deg, var(--gold), var(--gold-deep));
+    display:grid; place-items:center; color:#fff; font-weight:700;
+    font-family:'Amiri',serif; font-size:1.3rem;
+    flex-shrink:0;
+  }
+  .reviewer .info h4{font-size:1rem; color:var(--ink); margin-bottom:.2rem}
+  .reviewer .info span{font-size:.8rem; color:var(--ink-soft)}
+
+  /* ---------- Contact ---------- */
+  #contact{background:linear-gradient(180deg, var(--bg) 0%, var(--surface) 100%)}
+  .contact-grid{
+    display:grid; grid-template-columns:1fr 1.2fr; gap:0;
+    background:var(--surface); border-radius:10px;
+    box-shadow:var(--shadow-lg); overflow:hidden;
+    border:1px solid var(--border);
+  }
+  .contact-info{
+    background:var(--grad-dark-section);
+    color:#f7efe1; padding:3.5rem;
+    position:relative; overflow:hidden;
+  }
+  .contact-info h2{font-size:2rem; color:#f7efe1; margin-bottom:1rem; line-height:1.3}
+  .contact-info > p{color:rgba(247,239,225,.7); margin-bottom:2.5rem}
+  .info-list{list-style:none; display:flex; flex-direction:column; gap:1.5rem}
+  .info-list li{display:flex; gap:1rem; align-items:flex-start}
+  .info-list .ico{
+    width:42px; height:42px; border-radius:50%;
+    background:rgba(201,162,74,.15); border:1px solid rgba(201,162,74,.35);
+    display:grid; place-items:center; color:var(--gold); font-size:1.1rem;
+    flex-shrink:0;
+  }
+  .info-list .label{display:block; font-size:.8rem; color:var(--gold-soft); margin-bottom:.2rem; letter-spacing:1px}
+  .info-list .value{font-size:1rem; color:#f7efe1}
+  .socials{display:flex; gap:.8rem; margin-top:2.5rem; padding-top:2rem; border-top:1px solid rgba(201,162,74,.2)}
+  .socials a{
+    width:40px; height:40px; border-radius:50%;
+    background:rgba(201,162,74,.15); color:var(--gold-soft);
+    display:grid; place-items:center; text-decoration:none;
+    transition:all .3s; font-size:1rem;
+  }
+  .socials a:hover{background:var(--gold); color:#fff; transform:translateY(-3px) rotate(8deg)}
+
+  .contact-form{padding:3.5rem}
+  .contact-form h3{font-size:1.6rem; color:var(--ink); margin-bottom:.4rem}
+  .contact-form > p{color:var(--ink-soft); margin-bottom:2rem; font-size:.95rem}
+  .form-row{display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-bottom:1.2rem}
+  .field{display:flex; flex-direction:column; gap:.4rem}
+  .field label{font-size:.85rem; color:var(--ink); font-weight:500}
+  .field input, .field select, .field textarea{
+    padding:.85rem 1rem; border:1px solid var(--border-strong);
+    border-radius:4px; font-family:inherit; font-size:.95rem;
+    background:var(--bg); color:var(--ink); transition:all .3s;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{
+    outline:none; border-color:var(--gold); background:var(--surface);
+    box-shadow:0 0 0 3px rgba(201,162,74,.15);
+  }
+  .field textarea{resize:vertical; min-height:100px}
+  .contact-form button{width:100%; margin-top:.5rem; padding:1rem}
+
+  /* ---------- Footer ---------- */
+  footer{
+    background:#0d0905; color:rgba(247,239,225,.7);
+    padding:3rem 2rem 1.5rem; text-align:center;
+  }
+  [data-theme="dark"] footer{background:#000}
+  footer .container{display:flex; flex-direction:column; gap:1.5rem; align-items:center}
+  footer .logo .name{color:#f7efe1}
+  footer .links{display:flex; gap:2rem; flex-wrap:wrap; justify-content:center}
+  footer .links a{color:rgba(247,239,225,.6); text-decoration:none; font-size:.9rem; transition:color .3s}
+  footer .links a:hover{color:var(--gold-soft)}
+  footer .copy{
+    font-size:.85rem; color:rgba(247,239,225,.4);
+    padding-top:1.5rem; border-top:1px solid rgba(201,162,74,.15);
+    width:100%; max-width:600px;
+  }
+
+  /* ---------- Reveal ---------- */
+  .reveal{opacity:0; transform:translateY(30px); transition:all .8s cubic-bezier(.2,.8,.2,1)}
+  .reveal.in{opacity:1; transform:none}
+
+  /* ---------- Image placeholder shimmer ---------- */
+  img.lazy{
+    background:linear-gradient(90deg, var(--bg-deep) 0%, var(--bg) 50%, var(--bg-deep) 100%);
+    background-size:200% 100%;
+    animation: shimmer 1.5s infinite;
+  }
+  @keyframes shimmer{
+    0%{background-position:200% 0}
+    100%{background-position:-200% 0}
+  }
+
+  /* ---------- Theme toggle animation ---------- */
+  .icon-btn .sun, .icon-btn .moon{transition:all .4s ease; position:absolute}
+  [data-theme="light"] #themeBtn .moon{opacity:0; transform:rotate(90deg) scale(.5)}
+  [data-theme="light"] #themeBtn .sun{opacity:1; transform:rotate(0) scale(1)}
+  [data-theme="dark"] #themeBtn .sun{opacity:0; transform:rotate(-90deg) scale(.5)}
+  [data-theme="dark"] #themeBtn .moon{opacity:1; transform:rotate(0) scale(1)}
+  #themeBtn{position:relative; overflow:hidden}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 960px){
+    nav ul{
+      position:fixed; top:0; inset-inline-end:-100%; width:75%; height:100vh;
+      background:var(--surface); flex-direction:column; padding:6rem 2rem;
+      gap:1.5rem; transition:inset-inline-end .4s ease; box-shadow:-10px 0 40px rgba(0,0,0,.1);
+    }
+    nav.open ul{inset-inline-end:0}
+    .menu-toggle{display:block; z-index:60}
+    .nav > .btn{display:none}
+
+    .hero-inner{grid-template-columns:1fr; gap:3rem; text-align:center}
+    .hero-text .eyebrow, .hero-text h1, .hero-text p.lead{margin-left:auto; margin-right:auto}
+    .hero-actions{justify-content:center}
+    .hero-stats{justify-content:center}
+    .hero-3d{height:420px}
+
+    .about-grid{grid-template-columns:1fr; gap:3rem}
+    .about-features{grid-template-columns:1fr}
+
+    .showcase-grid{grid-template-columns:1fr}
+    .reviews-grid{grid-template-columns:1fr}
+    .gallery-grid{grid-template-columns:repeat(2, 1fr)}
+    .g1, .g6{grid-column:span 2}
+
+    .contact-grid{grid-template-columns:1fr}
+    .contact-info, .contact-form{padding:2.5rem}
+    .form-row{grid-template-columns:1fr}
+
+    section{padding:5rem 1.25rem}
+  }
+  @media (max-width: 520px){
+    .hero-stats{gap:1.5rem; flex-wrap:wrap}
+    .stat .num{font-size:1.6rem}
+    .gallery-grid{grid-auto-rows:140px}
+    .badge-float{padding:.6rem .9rem; font-size:.75rem}
+    .badge-float .ico{width:30px; height:30px; font-size:.85rem}
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <div class="nav">
+      <a href="#" class="logo">
+        <div class="logo-mark" data-i18n="logoMark">د</div>
+        <div class="logo-text">
+          <span class="name" data-i18n="brand"></span>
+          <span class="sub">Délati Pâtisserie</span>
+        </div>
+      </a>
+      <nav id="primaryNav">
+        <ul>
+          <li><a href="#home" data-i18n="navHome"></a></li>
+          <li><a href="#about" data-i18n="navAbout"></a></li>
+          <li><a href="#menu" data-i18n="navMenu"></a></li>
+          <li><a href="#gallery" data-i18n="navGallery"></a></li>
+          <li><a href="#reviews" data-i18n="navReviews"></a></li>
+          <li><a href="#contact" data-i18n="navContact"></a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeBtn" aria-label="Theme">
+          <span class="sun">☀</span>
+          <span class="moon">☾</span>
+        </button>
+        <div class="lang-wrap">
+          <button class="icon-btn" id="langBtn" aria-label="Language">🌐</button>
+          <div class="lang-menu" id="langMenu">
+            <button data-lang="ar" class="active">
+              <svg class="flag" viewBox="0 0 30 20"><rect width="30" height="6.67" fill="#007a3d"/><rect y="6.67" width="30" height="6.67" fill="#fff"/><rect y="13.33" width="30" height="6.67" fill="#000"/><rect width="10" height="20" fill="#ce1126"/></svg>
+              العربية
+            </button>
+            <button data-lang="en">
+              <svg class="flag" viewBox="0 0 30 20"><rect width="30" height="20" fill="#012169"/><path d="M0,0 L30,20 M30,0 L0,20" stroke="#fff" stroke-width="3"/><path d="M0,0 L30,20 M30,0 L0,20" stroke="#C8102E" stroke-width="1.5"/><rect x="12.5" width="5" height="20" fill="#fff"/><rect y="7.5" width="30" height="5" fill="#fff"/><rect x="13.5" width="3" height="20" fill="#C8102E"/><rect y="8.5" width="30" height="3" fill="#C8102E"/></svg>
+              English
+            </button>
+            <button data-lang="sv">
+              <svg class="flag" viewBox="0 0 30 20"><rect width="30" height="20" fill="#006aa7"/><rect x="9" width="3" height="20" fill="#fecc00"/><rect y="8.5" width="30" height="3" fill="#fecc00"/></svg>
+              Svenska
+            </button>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-gold" data-i18n="ctaReserve"></a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home" style="padding-top:3rem">
+    <div class="hero-inner">
+      <div class="hero-text reveal">
+        <div class="eyebrow" data-i18n="heroEyebrow"></div>
+        <h1 data-i18n-html="heroTitle"></h1>
+        <p class="lead" data-i18n="heroLead"></p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-gold" data-i18n="ctaMenu"></a>
+          <a href="#about" class="btn btn-outline" data-i18n="ctaStory"></a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><div class="num">+150</div><div class="lbl" data-i18n="stat1"></div></div>
+          <div class="stat"><div class="num">+18</div><div class="lbl" data-i18n="stat2"></div></div>
+          <div class="stat"><div class="num">+50K</div><div class="lbl" data-i18n="stat3"></div></div>
+        </div>
+      </div>
+      <div class="hero-3d reveal">
+        <canvas id="heroCanvas"></canvas>
+        <div class="badge-float badge-1">
+          <div class="ico">★</div>
+          <div><div class="t1">4.9 / 5</div><div class="t2" data-i18n="badge1"></div></div>
+        </div>
+        <div class="badge-float badge-2">
+          <div class="ico">♥</div>
+          <div><div class="t1" data-i18n="badge2t"></div><div class="t2" data-i18n="badge2"></div></div>
+        </div>
+        <div class="badge-float badge-3">
+          <div class="ico">✦</div>
+          <div><div class="t1" data-i18n="badge3t"></div><div class="t2" data-i18n="badge3"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container about-grid">
+      <div class="about-img-wrap reveal">
+        <div class="about-img">
+          <img class="lazy" alt="Delati pastries"
+               src="https://image.pollinations.ai/prompt/hyperrealistic%20luxury%20arabic%20baklava%20with%20crushed%20pistachios%20on%20top%2C%20golden%20honey%20syrup%20glistening%2C%20served%20on%20vintage%20brass%20plate%2C%20dark%20moody%20background%2C%20cinematic%20warm%20lighting%2C%20shallow%20depth%20of%20field%2C%208k%20food%20photography%2C%20michelin%20star%20presentation?width=600&height=750&nologo=true&enhance=true&model=flux&seed=11" />
+        </div>
+        <div class="estd">EST. MMVIII</div>
+      </div>
+      <div class="about-text reveal">
+        <div class="eyebrow" data-i18n="aboutEyebrow"></div>
+        <h2 data-i18n-html="aboutTitle"></h2>
+        <p data-i18n="aboutP1"></p>
+        <p data-i18n="aboutP2"></p>
+
+        <div class="about-features">
+          <div class="feat">
+            <div class="ico">✦</div>
+            <div>
+              <h4 data-i18n="feat1t"></h4>
+              <p data-i18n="feat1p"></p>
+            </div>
+          </div>
+          <div class="feat">
+            <div class="ico">❀</div>
+            <div>
+              <h4 data-i18n="feat2t"></h4>
+              <p data-i18n="feat2p"></p>
+            </div>
+          </div>
+          <div class="feat">
+            <div class="ico">♛</div>
+            <div>
+              <h4 data-i18n="feat3t"></h4>
+              <p data-i18n="feat3p"></p>
+            </div>
+          </div>
+          <div class="feat">
+            <div class="ico">✿</div>
+            <div>
+              <h4 data-i18n="feat4t"></h4>
+              <p data-i18n="feat4p"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow" data-i18n="menuEyebrow"></div>
+        <h2 data-i18n-html="menuTitle"></h2>
+        <p data-i18n="menuLead"></p>
+      </div>
+
+      <div class="cat-tabs reveal">
+        <button class="tab active" data-cat="all" data-i18n="tabAll"></button>
+        <button class="tab" data-cat="east" data-i18n="tabEast"></button>
+        <button class="tab" data-cat="west" data-i18n="tabWest"></button>
+        <button class="tab" data-cat="cake" data-i18n="tabCake"></button>
+        <button class="tab" data-cat="choco" data-i18n="tabChoco"></button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <div class="item reveal" data-cat="east">
+          <div class="item-img">
+            <img class="lazy" alt="Dubai Chocolate"
+                 src="https://image.pollinations.ai/prompt/dubai%20chocolate%20bar%20broken%20in%20half%20showing%20pistachio%20cream%20and%20crispy%20kunafa%20filling%2C%20luxury%20chocolate%2C%20food%20photography?width=500&height=400&nologo=true&model=flux&seed=421"
+                 onerror="this.onerror=null;this.src='https://image.pollinations.ai/prompt/chocolate%20bar%20with%20pistachio%20and%20kunafa%20filling%2C%20food%20photo?width=500&height=400&nologo=true&seed=721';this.onerror=function(){this.src='https://images.unsplash.com/photo-1606312619070-d48b4c652a52?w=500&q=80&auto=format&fit=crop';}" />
+            <span class="tag" data-i18n="tagBest"></span>
+          </div>
+          <div class="item-body">
+            <h3 data-i18n="m1t"></h3>
+            <p class="desc" data-i18n="m1d"></p>
+            <div class="item-foot">
+              <div class="price">120 <small data-i18n="perPiece"></small></div>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="item reveal" data-cat="east">
+          <div class="item-img">
+            <img class="lazy" alt="Kunafa"
+                 src="https://image.pollinations.ai/prompt/kunafa%20dessert%20with%20cream%20and%20pistachios%2C%20professional%20food%20photography%2C%20warm%20lighting?width=500&height=400&nologo=true&model=flux&seed=122"
+                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1722010668894-d6b81f96ed6b?w=500&q=80&auto=format&fit=crop'" />
+          </div>
+          <div class="item-body">
+            <h3 data-i18n="m2t"></h3>
+            <p class="desc" data-i18n="m2d"></p>
+            <div class="item-foot">
+              <div class="price">75 <small data-i18n="perKg"></small></div>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="item reveal" data-cat="east">
+          <div class="item-img">
+            <img class="lazy" alt="Maamoul"
+                 src="https://image.pollinations.ai/prompt/hyperrealistic%20maamoul%20cookies%20filled%20with%20dates%20and%20walnuts%2C%20intricate%20decorative%20mold%20patterns%2C%20dusted%20with%20powdered%20sugar%2C%20arabic%20eid%20dessert%20arranged%20on%20wooden%20board%20with%20brass%20bowl%20of%20arabic%20coffee%2C%20warm%20natural%20lighting%2C%208k%20food%20photography?width=500&height=400&nologo=true&enhance=true&model=flux&seed=23" />
+          </div>
+          <div class="item-body">
+            <h3 data-i18n="m3t"></h3>
+            <p class="desc" data-i18n="m3d"></p>
+            <div class="item-foot">
+              <div class="price">95 <small data-i18n="perBox"></small></div>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="item reveal" data-cat="west">
+          <div class="item-img">
+            <img class="lazy" alt="Macarons"
+                 loading="eager"
+                 src="https://images.unsplash.com/photo-1612203985729-70726954388c?w=500&h=400&fit=crop&q=80"
+                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=500&h=400&fit=crop&q=80';this.onerror=function(){this.src='https://images.unsplash.com/photo-1558326567-98ae2405596b?w=500&h=400&fit=crop&q=80';this.onerror=function(){this.src='https://images.unsplash.com/photo-1569864358642-9d1684040f43?w=500&h=400&fit=crop&q=80';this.onerror=function(){this.src='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 500 400&quot;><defs><radialGradient id=&quot;b&quot; cx=&quot;50%25&quot; cy=&quot;40%25&quot;><stop offset=&quot;0%25&quot; stop-color=&quot;%23fff8ea&quot;/><stop offset=&quot;100%25&quot; stop-color=&quot;%23d9b86a&quot;/></radialGradient></defs><rect width=&quot;500&quot; height=&quot;400&quot; fill=&quot;url(%23b)&quot;/><g transform=&quot;translate(250 200)&quot;><ellipse cx=&quot;-90&quot; cy=&quot;0&quot; rx=&quot;55&quot; ry=&quot;22&quot; fill=&quot;%23e7c074&quot;/><ellipse cx=&quot;-90&quot; cy=&quot;-15&quot; rx=&quot;55&quot; ry=&quot;18&quot; fill=&quot;%23f4d99a&quot;/><ellipse cx=&quot;-90&quot; cy=&quot;15&quot; rx=&quot;55&quot; ry=&quot;18&quot; fill=&quot;%23f4d99a&quot;/><ellipse cx=&quot;0&quot; cy=&quot;0&quot; rx=&quot;55&quot; ry=&quot;22&quot; fill=&quot;%23c9a24a&quot;/><ellipse cx=&quot;0&quot; cy=&quot;-15&quot; rx=&quot;55&quot; ry=&quot;18&quot; fill=&quot;%23d9b86a&quot;/><ellipse cx=&quot;0&quot; cy=&quot;15&quot; rx=&quot;55&quot; ry=&quot;18&quot; fill=&quot;%23d9b86a&quot;/><ellipse cx=&quot;90&quot; cy=&quot;0&quot; rx=&quot;55&quot; ry=&quot;22&quot; fill=&quot;%23a07e2e&quot;/><ellipse cx=&quot;90&quot; cy=&quot;-15&quot; rx=&quot;55&quot; ry=&quot;18&quot; fill=&quot;%23b8943c&quot;/><ellipse cx=&quot;90&quot; cy=&quot;15&quot; rx=&quot;55&quot; ry=&quot;18&quot; fill=&quot;%23b8943c&quot;/></g></svg>');}}}" />
+            <span class="tag" data-i18n="tagNew"></span>
+          </div>
+          <div class="item-body">
+            <h3 data-i18n="m4t"></h3>
+            <p class="desc" data-i18n="m4d"></p>
+            <div class="item-foot">
+              <div class="price">120 <small data-i18n="perBox"></small></div>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="item reveal" data-cat="west">
+          <div class="item-img">
+            <img class="lazy" alt="Eclair"
+                 src="https://image.pollinations.ai/prompt/chocolate%20eclair%20dessert%2C%20professional%20food%20photography?width=500&height=400&nologo=true&model=flux&seed=125"
+                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1623334044303-241021148842?w=500&q=80&auto=format&fit=crop'" />
+          </div>
+          <div class="item-body">
+            <h3 data-i18n="m5t"></h3>
+            <p class="desc" data-i18n="m5d"></p>
+            <div class="item-foot">
+              <div class="price">18 <small data-i18n="perPiece"></small></div>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="item reveal" data-cat="west">
+          <div class="item-img">
+            <img class="lazy" alt="Mille feuille"
+                 src="https://image.pollinations.ai/prompt/mille%20feuille%20pastry%20with%20cream%20and%20powdered%20sugar%2C%20french%20dessert%20food%20photography?width=500&height=400&nologo=true&model=flux&seed=326"
+                 onerror="this.onerror=null;this.src='https://image.pollinations.ai/prompt/napoleon%20pastry%20vanilla%20cream%20layers%2C%20food%20photo?width=500&height=400&nologo=true&seed=999';this.onerror=function(){this.src='https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500&q=80&auto=format&fit=crop';}" />
+          </div>
+          <div class="item-body">
+            <h3 data-i18n="m6t"></h3>
+            <p class="desc" data-i18n="m6d"></p>
+            <div class="item-foot">
+              <div class="price">22 <small data-i18n="perPiece"></small></div>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="item reveal" data-cat="cake">
+          <div class="item-img">
+            <img class="lazy" alt="Royal cake"
+                 src="https://image.pollinations.ai/prompt/luxury%20gold%20wedding%20cake%2C%20professional%20food%20photography?width=500&height=400&nologo=true&model=flux&seed=127"
+                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1535141192574-5d4897c12636?w=500&q=80&auto=format&fit=crop'" />
+            <span class="tag" data-i18n="tagSpecial"></span>
+          </div>
+          <div class="item-body">
+            <h3 data-i18n="m7t"></h3>
+            <p class="desc" data-i18n="m7d"></p>
+            <div class="item-foot">
+              <div class="price">450 <small data-i18n="perMedium"></small></div>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="item reveal" data-cat="cake">
+          <div class="item-img">
+            <img class="lazy" alt="Tiramisu"
+                 src="https://image.pollinations.ai/prompt/italian%20tiramisu%20dessert%20in%20glass%2C%20professional%20food%20photography?width=500&height=400&nologo=true&model=flux&seed=128"
+                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=500&q=80&auto=format&fit=crop'" />
+          </div>
+          <div class="item-body">
+            <h3 data-i18n="m8t"></h3>
+            <p class="desc" data-i18n="m8d"></p>
+            <div class="item-foot">
+              <div class="price">28 <small data-i18n="perPiece"></small></div>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="item reveal" data-cat="choco">
+          <div class="item-img">
+            <img class="lazy" alt="Truffles"
+                 src="https://image.pollinations.ai/prompt/luxury%20chocolate%20truffles%20in%20box%2C%20professional%20food%20photography?width=500&height=400&nologo=true&model=flux&seed=129"
+                 onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1549007994-cb92caebd54b?w=500&q=80&auto=format&fit=crop'" />
+          </div>
+          <div class="item-body">
+            <h3 data-i18n="m9t"></h3>
+            <p class="desc" data-i18n="m9d"></p>
+            <div class="item-foot">
+              <div class="price">180 <small data-i18n="perBox"></small></div>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWCASE -->
+  <section class="showcase">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow" data-i18n="showEyebrow"></div>
+        <h2 data-i18n-html="showTitle"></h2>
+        <p data-i18n="showLead"></p>
+      </div>
+      <div class="showcase-grid">
+        <div class="show-card reveal">
+          <div class="num">01</div>
+          <h3 data-i18n="sh1t"></h3>
+          <p data-i18n="sh1p"></p>
+        </div>
+        <div class="show-card reveal">
+          <div class="num">02</div>
+          <h3 data-i18n="sh2t"></h3>
+          <p data-i18n="sh2p"></p>
+        </div>
+        <div class="show-card reveal">
+          <div class="num">03</div>
+          <h3 data-i18n="sh3t"></h3>
+          <p data-i18n="sh3p"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow" data-i18n="galEyebrow"></div>
+        <h2 data-i18n-html="galTitle"></h2>
+        <p data-i18n="galLead"></p>
+      </div>
+      <div class="gallery-grid reveal">
+        <div class="g g1"><img class="lazy" alt="" loading="eager"
+             src="https://image.pollinations.ai/prompt/arabic%20baklava%20pistachio%20dessert%20display?width=700&height=700&nologo=true&model=flux&seed=531"
+             onerror="this.onerror=null;this.src='https://image.pollinations.ai/prompt/baklava?width=700&height=700&model=turbo&seed=731';this.onerror=function(){this.src='https://images.unsplash.com/photo-1519915028121-7d3463d20b13?w=700&q=80';}" /></div>
+        <div class="g g2"><img class="lazy" alt=""
+             src="https://image.pollinations.ai/prompt/french%20pastries%20on%20marble?width=400&height=400&nologo=true&model=flux&seed=532"
+             onerror="this.onerror=null;this.src='https://image.pollinations.ai/prompt/pastries?width=400&height=400&model=turbo&seed=732';this.onerror=function(){this.src='https://images.unsplash.com/photo-1517433367423-c7e5b0f35086?w=400&q=80';}" /></div>
+        <div class="g g3"><img class="lazy" alt=""
+             src="https://image.pollinations.ai/prompt/chocolate%20bonbons%20gold%20leaf?width=400&height=400&nologo=true&model=flux&seed=533"
+             onerror="this.onerror=null;this.src='https://image.pollinations.ai/prompt/chocolate%20pralines?width=400&height=400&model=turbo&seed=733';this.onerror=function(){this.src='https://images.unsplash.com/photo-1549007994-cb92caebd54b?w=400&q=80';}" /></div>
+        <div class="g g4"><img class="lazy" alt=""
+             src="https://image.pollinations.ai/prompt/vanilla%20cake%20slice%20with%20berries?width=400&height=400&nologo=true&model=flux&seed=534"
+             onerror="this.onerror=null;this.src='https://image.pollinations.ai/prompt/cake%20slice%20berries?width=400&height=400&model=turbo&seed=734';this.onerror=function(){this.src='https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400&q=80';}" /></div>
+        <div class="g g5"><img class="lazy" alt=""
+             src="https://image.pollinations.ai/prompt/macarons%20tower%20pastel?width=400&height=400&nologo=true&model=flux&seed=535"
+             onerror="this.onerror=null;this.src='https://image.pollinations.ai/prompt/macarons?width=400&height=400&model=turbo&seed=735';this.onerror=function(){this.src='https://images.unsplash.com/photo-1569864358642-9d1684040f43?w=400&q=80';}" /></div>
+        <div class="g g6"><img class="lazy" alt=""
+             src="https://image.pollinations.ai/prompt/luxury%20dessert%20shop%20interior%20gold%20brown%20cream?width=800&height=400&nologo=true&model=flux&seed=536"
+             onerror="this.onerror=null;this.src='https://image.pollinations.ai/prompt/patisserie%20interior?width=800&height=400&model=turbo&seed=736';this.onerror=function(){this.src='https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=800&q=80';}" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow" data-i18n="revEyebrow"></div>
+        <h2 data-i18n-html="revTitle"></h2>
+        <p data-i18n="revLead"></p>
+      </div>
+      <div class="reviews-grid">
+        <div class="review reveal">
+          <div class="stars">★★★★★</div>
+          <p data-i18n="rev1"></p>
+          <div class="reviewer">
+            <div class="avatar" data-i18n="rev1av"></div>
+            <div class="info">
+              <h4 data-i18n="rev1n"></h4>
+              <span data-i18n="rev1r"></span>
+            </div>
+          </div>
+        </div>
+        <div class="review reveal">
+          <div class="stars">★★★★★</div>
+          <p data-i18n="rev2"></p>
+          <div class="reviewer">
+            <div class="avatar" data-i18n="rev2av"></div>
+            <div class="info">
+              <h4 data-i18n="rev2n"></h4>
+              <span data-i18n="rev2r"></span>
+            </div>
+          </div>
+        </div>
+        <div class="review reveal">
+          <div class="stars">★★★★★</div>
+          <p data-i18n="rev3"></p>
+          <div class="reviewer">
+            <div class="avatar" data-i18n="rev3av"></div>
+            <div class="info">
+              <h4 data-i18n="rev3n"></h4>
+              <span data-i18n="rev3r"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow" data-i18n="conEyebrow"></div>
+        <h2 data-i18n-html="conTitle"></h2>
+        <p data-i18n="conLead"></p>
+      </div>
+
+      <div class="contact-grid reveal">
+        <div class="contact-info">
+          <h2 data-i18n-html="conInfoTitle"></h2>
+          <p data-i18n="conInfoLead"></p>
+          <ul class="info-list">
+            <li>
+              <div class="ico">⌖</div>
+              <div>
+                <span class="label" data-i18n="conAddress"></span>
+                <span class="value" data-i18n="conAddressVal"></span>
+              </div>
+            </li>
+            <li>
+              <div class="ico">☏</div>
+              <div>
+                <span class="label" data-i18n="conPhone"></span>
+                <span class="value">+966 11 456 7890</span>
+              </div>
+            </li>
+            <li>
+              <div class="ico">✉</div>
+              <div>
+                <span class="label" data-i18n="conEmail"></span>
+                <span class="value">hello@delati.sa</span>
+              </div>
+            </li>
+            <li>
+              <div class="ico">⏱</div>
+              <div>
+                <span class="label" data-i18n="conHours"></span>
+                <span class="value" data-i18n-html="conHoursVal"></span>
+              </div>
+            </li>
+          </ul>
+          <div class="socials">
+            <a href="#">◉</a><a href="#">✕</a><a href="#">♪</a><a href="#">✆</a><a href="#">◈</a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <h3 data-i18n="formTitle"></h3>
+          <p data-i18n="formLead"></p>
+          <div class="form-row">
+            <div class="field"><label data-i18n="fName"></label><input type="text" required></div>
+            <div class="field"><label data-i18n="fPhone"></label><input type="tel" required></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label data-i18n="fEmail"></label><input type="email"></div>
+            <div class="field">
+              <label data-i18n="fType"></label>
+              <select id="fSelect"></select>
+            </div>
+          </div>
+          <div class="field" style="margin-bottom:1.5rem">
+            <label data-i18n="fMsg"></label>
+            <textarea required></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold" data-i18n="fSubmit"></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <a href="#" class="logo">
+        <div class="logo-mark" data-i18n="logoMark">د</div>
+        <div class="logo-text">
+          <span class="name" style="color:#f7efe1" data-i18n="brand"></span>
+          <span class="sub" style="color:var(--gold-soft)">Délati Pâtisserie</span>
+        </div>
+      </a>
+      <div class="links">
+        <a href="#home" data-i18n="navHome"></a>
+        <a href="#about" data-i18n="navAbout"></a>
+        <a href="#menu" data-i18n="navMenu"></a>
+        <a href="#gallery" data-i18n="navGallery"></a>
+        <a href="#contact" data-i18n="navContact"></a>
+      </div>
+      <div class="copy" data-i18n="copy"></div>
+    </div>
+  </footer>
+
+<!-- Three.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+<script>
+/* ================= I18N ================= */
+const I18N = {
+  ar: {
+    dir:'rtl', logoMark:'د', brand:'ديلاتي',
+    topbar:'توصيل مجاني للطلبات فوق ٢٠٠ ر.س • طازج يومياً من فرننا إلى بابك • اطلب الآن',
+    navHome:'الرئيسية', navAbout:'عن ديلاتي', navMenu:'القائمة', navGallery:'المعرض', navReviews:'آراء العملاء', navContact:'تواصل معنا',
+    ctaReserve:'احجز طاولتك',
+    heroEyebrow:'Since 2008 — صناعة الأناقة',
+    heroTitle:'أصالة الشرق<br>بلمسة <span class="accent">فرنسية</span><br>راقية',
+    heroLead:'في ديلاتي، نمزج بين عبق البقلاوة والكنافة وفنّ الماكرون والإكلير، لنقدّم لك تجربة حلويات لا تُنسى تليق بأرقى المناسبات.',
+    ctaMenu:'اكتشف القائمة', ctaStory:'قصتنا',
+    stat1:'نوع حلوى', stat2:'عاماً من الإبداع', stat3:'عميل سعيد',
+    badge1:'تقييم العملاء', badge2t:'طازج يومياً', badge2:'من فرننا الخاص', badge3t:'مكوّنات فاخرة', badge3:'مختارة بعناية',
+
+    aboutEyebrow:'Our Story — حكايتنا',
+    aboutTitle:'حيث يلتقي <span class="accent">التراث</span> بالفن المعاصر',
+    aboutP1:'منذ أكثر من ثمانية عشر عاماً، يحمل اسم ديلاتي رسالة بسيطة وعميقة: أن نصنع الحلويات كما لو كانت قطعاً فنية. نختار حبات الفستق الحلبي، ونزن قطرات العسل، ونرتق طبقات البقلاوة طبقةً طبقة، بنفس الشغف الذي يخبز به الباستري شيف الفرنسي ماكرونه الذهبي.',
+    aboutP2:'محلّنا الفاخر هو ملتقى لعشّاق الذوق الرفيع — مكان تستمتع فيه بكوب من القهوة العربية بجوار قطعة من الميل فوي.',
+    feat1t:'حرفية يدوية', feat1p:'كل قطعة تُصنع يدوياً على يد شيفاتنا الخبراء.',
+    feat2t:'مكوّنات فاخرة', feat2p:'فستق حلبي، زبدة فرنسية، شوكولا بلجيكية.',
+    feat3t:'تجربة راقية', feat3p:'تغليف أنيق يليق بهداياك ومناسباتك.',
+    feat4t:'طازج يومياً', feat4p:'نخبز كل صباح لنضمن أعلى مستويات الجودة.',
+
+    menuEyebrow:'Our Menu — قائمتنا',
+    menuTitle:'تشكيلة من <span class="accent">أرقى</span> الحلويات',
+    menuLead:'تذوّق روائعنا المختارة بعناية — من بقلاوة الفستق إلى ماكرون الفانيليا.',
+    tabAll:'الكل', tabEast:'شرقية', tabWest:'غربية', tabCake:'كيك مناسبات', tabChoco:'شوكولاتة',
+    tagBest:'الأكثر طلباً', tagNew:'جديد', tagSpecial:'مميز',
+    perKg:'ر.س / كيلو', perBox:'ر.س / علبة', perPiece:'ر.س / قطعة', perMedium:'ر.س / حجم وسط',
+
+    m1t:'شوكولاتة دبي الفاخرة', m1d:'لوح شوكولاتة فاخر محشوّ بكريمة الفستق الحلبي وقطع الكنافة المقرمشة الذهبية — التريند العالمي بلمسة ديلاتي.',
+    m2t:'كنافة بالقشطة', m2d:'شعيرات كنافة محمّصة بزبدة البقر مع قشطة طازجة وفستق مفروم.',
+    m3t:'معمول التمر والجوز', m3d:'قوالب سميد ناعمة محشوة بعجوة المدينة والجوز بنكهة ماء الزهر.',
+    m4t:'ماكرون فرنسي مشكّل', m4d:'علبة فاخرة تضم 12 قطعة بنكهات الفانيليا والفستق والورد والكراميل.',
+    m5t:'إكلير الشوكولاتة البلجيكية', m5d:'عجينة شو طريّة محشوة بكريمة الفانيليا ومغطاة بشوكولاتة بلجيكية.',
+    m6t:'ميل فوي بالفانيليا', m6d:'طبقات ذهبية مقرمشة من البف باستري مع كريمة شانتيلي بالفانيليا.',
+    m7t:'كيكة الذهب الملكية', m7d:'كيكة فاخرة بثلاث طبقات مكسوة بكريمة الفانيليا وزخارف ذهبية صالحة للأكل.',
+    m8t:'تيراميسو إيطالي', m8d:'طبقات بسكويت ليدي فينجر منقوعة بالإسبريسو مع كريمة المسكربوني والكاكاو.',
+    m9t:'ترفل الشوكولاتة الفاخرة', m9d:'علبة من 16 قطعة ترفل بنكهات الموكا والبرتقال واللوز والكراميل المالح.',
+
+    showEyebrow:'The Delati Way — تجربة ديلاتي',
+    showTitle:'لماذا <span class="accent">ديلاتي</span>؟',
+    showLead:'ثلاثة أركان تصنع الفرق وتجعل من كل قطعة حلوى تجربة لا تُنسى.',
+    sh1t:'وصفات أصيلة', sh1p:'وصفات توارثناها عبر الأجيال وأضفنا لها لمسة معاصرة من شيفاتنا العالميين.',
+    sh2t:'مكوّنات منتقاة', sh2p:'فستق حلب، زبدة نورماندي، شوكولاتة بلجيكية، وفانيليا مدغشقر.',
+    sh3t:'تغليف يليق بك', sh3p:'كل علبة تُغلَّف بعناية الفنانين لتصل كقطعة فنية تليق بمناسبتك.',
+
+    galEyebrow:'Gallery — معرضنا',
+    galTitle:'لحظات من <span class="accent">ديلاتي</span>',
+    galLead:'اكتشف عالمنا الفاخر من خلال صور حلوياتنا ومحلّاتنا الراقية.',
+
+    revEyebrow:'Testimonials — آراؤكم',
+    revTitle:'كلمات <span class="accent">عملائنا</span>',
+    revLead:'نفخر بثقتكم — وهذه بعض من أجمل الكلمات التي وصلتنا.',
+    rev1:'"تجربة استثنائية بكل المقاييس. البقلاوة كأنها صُنعت من الجنّة، والتغليف يليق بأرقى الهدايا."', rev1av:'س', rev1n:'سارة العبدالله', rev1r:'عميلة منتظمة',
+    rev2:'"طلبت كيكة العيد من ديلاتي وكانت قطعة فنية بحقّ. الطعم رائع والتقديم يبهر الضيوف."', rev2av:'م', rev2n:'محمد الراشد', rev2r:'عميل جديد',
+    rev3:'"الماكرون عندهم لا يقل عن أرقى محلات باريس، والكنافة طعمها يأخذك إلى بيت جدتي."', rev3av:'ل', rev3n:'لمى الشمري', rev3r:'عاشقة الحلويات',
+
+    conEyebrow:'Contact — تواصل معنا',
+    conTitle:'احجز <span class="accent">طاولتك</span> أو اطلب الآن',
+    conLead:'تواصل معنا لحجز طاولة أو لطلب حلوياتك المفضّلة لأي مناسبة.',
+    conInfoTitle:'دعنا <span class="accent">نلتقي</span>',
+    conInfoLead:'فريقنا جاهز لخدمتك على مدار الأسبوع. زرنا أو تواصل معنا بأي وسيلة تفضّلها.',
+    conAddress:'العنوان', conAddressVal:'شارع الأمير محمد بن عبدالعزيز، حي الحمراء، الرياض',
+    conPhone:'الهاتف', conEmail:'البريد الإلكتروني', conHours:'ساعات العمل',
+    conHoursVal:'السبت – الخميس: ٩ ص – ١٢ م<br>الجمعة: ٢ م – ١٢ م',
+    formTitle:'أرسل لنا طلبك', formLead:'سنرد عليك خلال ساعات العمل بأسرع وقت.',
+    fName:'الاسم الكامل', fPhone:'رقم الجوال', fEmail:'البريد الإلكتروني', fType:'نوع الطلب', fMsg:'تفاصيل الطلب', fSubmit:'إرسال الطلب',
+    fTypes:['حجز طاولة','طلب حلويات','كيكة مناسبة','طلب للشركات','استفسار عام'],
+    formAlert:'شكراً لك! سنتواصل معك قريباً.',
+    copy:'© 2026 ديلاتي — جميع الحقوق محفوظة. صُنع بشغف في الرياض.'
+  },
+  en: {
+    dir:'ltr', logoMark:'D', brand:'Délati',
+    topbar:'Free delivery on orders over 200 SAR • Fresh every day from our oven to your door • Order now',
+    navHome:'Home', navAbout:'About', navMenu:'Menu', navGallery:'Gallery', navReviews:'Reviews', navContact:'Contact',
+    ctaReserve:'Reserve a Table',
+    heroEyebrow:'Since 2008 — Crafted Elegance',
+    heroTitle:'Eastern Heritage<br>with a <span class="accent">French</span><br>Refinement',
+    heroLead:'At Délati, we blend the aromas of baklava and kunafa with the artistry of macarons and éclairs — an unforgettable dessert experience for your finest moments.',
+    ctaMenu:'Discover Menu', ctaStory:'Our Story',
+    stat1:'Sweet varieties', stat2:'Years of mastery', stat3:'Happy customers',
+    badge1:'Customer rating', badge2t:'Fresh Daily', badge2:'From our oven', badge3t:'Premium Ingredients', badge3:'Carefully selected',
+
+    aboutEyebrow:'Our Story',
+    aboutTitle:'Where <span class="accent">Tradition</span> Meets Modern Art',
+    aboutP1:'For over eighteen years, the name Délati has carried a simple, profound mission: to craft desserts as works of art. We select Aleppo pistachios, weigh drops of honey, and layer baklava with the same passion a Parisian chef bakes his golden macarons.',
+    aboutP2:'Our boutique is a meeting place for connoisseurs — where you can enjoy a cup of Arabic coffee beside a slice of mille-feuille.',
+    feat1t:'Handcrafted', feat1p:'Every piece is made by hand by our master chefs.',
+    feat2t:'Premium Ingredients', feat2p:'Aleppo pistachios, French butter, Belgian chocolate.',
+    feat3t:'Luxurious Experience', feat3p:'Elegant packaging worthy of your gifts and occasions.',
+    feat4t:'Fresh Daily', feat4p:'Baked every morning to guarantee the highest quality.',
+
+    menuEyebrow:'Our Menu',
+    menuTitle:'A Selection of the <span class="accent">Finest</span> Sweets',
+    menuLead:'Taste our carefully curated creations — from pistachio baklava to vanilla macarons.',
+    tabAll:'All', tabEast:'Eastern', tabWest:'Western', tabCake:'Occasion Cakes', tabChoco:'Chocolate',
+    tagBest:'Bestseller', tagNew:'New', tagSpecial:'Special',
+    perKg:'SAR / kg', perBox:'SAR / box', perPiece:'SAR / piece', perMedium:'SAR / medium',
+
+    m1t:'Luxury Dubai Chocolate', m1d:'A premium chocolate bar filled with Aleppo pistachio cream and crispy golden kunafa — the global trend with a Délati twist.',
+    m2t:'Kunafa with Cream', m2d:'Toasted kunafa strands with fresh cream and crushed pistachios.',
+    m3t:'Date & Walnut Maamoul', m3d:'Soft semolina cookies filled with Medina dates and walnuts, scented with orange blossom.',
+    m4t:'Assorted French Macarons', m4d:'A luxury box of 12 macarons — vanilla, pistachio, rose and caramel.',
+    m5t:'Belgian Chocolate Éclair', m5d:'Tender choux pastry filled with vanilla cream and topped with Belgian chocolate.',
+    m6t:'Vanilla Mille-Feuille', m6d:'Crisp golden puff pastry layers with vanilla Chantilly cream.',
+    m7t:'Royal Gold Cake', m7d:'A luxurious three-tier cake covered in vanilla cream with edible gold décor.',
+    m8t:'Italian Tiramisu', m8d:'Espresso-soaked ladyfingers with mascarpone cream and cocoa.',
+    m9t:'Luxury Chocolate Truffles', m9d:'A box of 16 truffles — mocha, orange, almond and salted caramel.',
+
+    showEyebrow:'The Délati Way',
+    showTitle:'Why <span class="accent">Délati</span>?',
+    showLead:'Three pillars that make every bite an unforgettable experience.',
+    sh1t:'Authentic Recipes', sh1p:'Recipes passed down through generations with a modern touch from our world-class chefs.',
+    sh2t:'Curated Ingredients', sh2p:'Aleppo pistachios, Normandy butter, Belgian chocolate, Madagascar vanilla.',
+    sh3t:'Packaging That Honors You', sh3p:'Each box is wrapped with artisan care — a piece of art worthy of any occasion.',
+
+    galEyebrow:'Gallery',
+    galTitle:'Moments from <span class="accent">Délati</span>',
+    galLead:'Discover our luxurious world through images of our sweets and boutique.',
+
+    revEyebrow:'Testimonials',
+    revTitle:'Words from <span class="accent">Our Guests</span>',
+    revLead:'We are honored by your trust — here are some of our favorite words.',
+    rev1:'"An exceptional experience. The baklava is heavenly and the packaging is worthy of the finest gifts."', rev1av:'S', rev1n:'Sarah Al-Abdullah', rev1r:'Regular guest',
+    rev2:'"I ordered the Eid cake from Délati and it was truly a work of art. Stunning taste and presentation."', rev2av:'M', rev2n:'Mohammed Al-Rashed', rev2r:'New customer',
+    rev3:'"Their macarons rival the finest Paris patisseries, and the kunafa tastes like my grandmother\'s."', rev3av:'L', rev3n:'Lama Al-Shammari', rev3r:'Dessert lover',
+
+    conEyebrow:'Contact',
+    conTitle:'Reserve <span class="accent">Your Table</span> or Order Now',
+    conLead:'Contact us to book a table or order your favorite sweets for any occasion.',
+    conInfoTitle:'Let\'s <span class="accent">Meet</span>',
+    conInfoLead:'Our team is ready to serve you all week. Visit us or reach out any way you prefer.',
+    conAddress:'Address', conAddressVal:'Prince Mohammed bin Abdulaziz St., Al-Hamra, Riyadh',
+    conPhone:'Phone', conEmail:'Email', conHours:'Opening Hours',
+    conHoursVal:'Sat – Thu: 9 AM – 12 AM<br>Friday: 2 PM – 12 AM',
+    formTitle:'Send Us Your Request', formLead:'We will respond during business hours as soon as possible.',
+    fName:'Full Name', fPhone:'Mobile Number', fEmail:'Email Address', fType:'Request Type', fMsg:'Request Details', fSubmit:'Send Request',
+    fTypes:['Table reservation','Sweets order','Occasion cake','Corporate order','General inquiry'],
+    formAlert:'Thank you! We will contact you soon.',
+    copy:'© 2026 Délati — All rights reserved. Crafted with passion in Riyadh.'
+  },
+  sv: {
+    dir:'ltr', logoMark:'D', brand:'Délati',
+    topbar:'Fri leverans vid beställning över 200 SAR • Färskt varje dag från vår ugn till din dörr • Beställ nu',
+    navHome:'Hem', navAbout:'Om oss', navMenu:'Meny', navGallery:'Galleri', navReviews:'Recensioner', navContact:'Kontakt',
+    ctaReserve:'Boka bord',
+    heroEyebrow:'Sedan 2008 — Hantverksmässig elegans',
+    heroTitle:'Österländsk tradition<br>med <span class="accent">fransk</span><br>finess',
+    heroLead:'Hos Délati blandar vi doften av baklava och kunafa med konsten i macarons och éclairs — en oförglömlig efterrättsupplevelse för dina finaste stunder.',
+    ctaMenu:'Utforska menyn', ctaStory:'Vår historia',
+    stat1:'Sorter av sötsaker', stat2:'År av mästerskap', stat3:'Nöjda kunder',
+    badge1:'Kundbetyg', badge2t:'Färskt dagligen', badge2:'Från vår ugn', badge3t:'Premiumingredienser', badge3:'Noggrant utvalda',
+
+    aboutEyebrow:'Vår historia',
+    aboutTitle:'Där <span class="accent">tradition</span> möter modern konst',
+    aboutP1:'I över arton år har namnet Délati burit ett enkelt och djupt budskap: att skapa efterrätter som konstverk. Vi väljer pistaschnötter från Aleppo, väger droppar honung och bygger baklava lager för lager med samma passion som en parisisk konditor bakar sina gyllene macarons.',
+    aboutP2:'Vår boutique är en mötesplats för finsmakare — där du njuter av en kopp arabiskt kaffe vid sidan av en bit mille-feuille.',
+    feat1t:'Handgjort', feat1p:'Varje bit görs för hand av våra mästerkonditorer.',
+    feat2t:'Premiumingredienser', feat2p:'Aleppo-pistaschnötter, franskt smör, belgisk choklad.',
+    feat3t:'Lyxig upplevelse', feat3p:'Eleganta förpackningar värdiga dina gåvor och tillfällen.',
+    feat4t:'Färskt dagligen', feat4p:'Vi bakar varje morgon för högsta kvalitet.',
+
+    menuEyebrow:'Vår meny',
+    menuTitle:'Ett urval av de <span class="accent">finaste</span> sötsakerna',
+    menuLead:'Smaka våra noggrant utvalda kreationer — från pistaschbaklava till vaniljmacarons.',
+    tabAll:'Alla', tabEast:'Österländska', tabWest:'Västerländska', tabCake:'Festtårtor', tabChoco:'Choklad',
+    tagBest:'Bästsäljare', tagNew:'Nyhet', tagSpecial:'Special',
+    perKg:'SAR / kg', perBox:'SAR / ask', perPiece:'SAR / styck', perMedium:'SAR / mellan',
+
+    m1t:'Lyxig Dubai-choklad', m1d:'En premiumchokladkaka fylld med Aleppo-pistaschkräm och krispig gyllene kunafa — den globala trenden med en Délati-twist.',
+    m2t:'Kunafa med grädde', m2d:'Rostade kunafa-trådar med färsk grädde och krossade pistaschnötter.',
+    m3t:'Maamoul med dadlar & valnötter', m3d:'Mjuka semolinakakor fyllda med dadlar och valnötter, doftande av apelsinblomma.',
+    m4t:'Franska macarons – assortment', m4d:'En lyxlåda med 12 macarons – vanilj, pistasch, ros och kola.',
+    m5t:'Éclair med belgisk choklad', m5d:'Mjuk choux-deg fylld med vaniljkräm och täckt av belgisk choklad.',
+    m6t:'Mille-feuille med vanilj', m6d:'Frasiga, gyllene smördegslager med vanilj-chantillygrädde.',
+    m7t:'Kunglig guldtårta', m7d:'En lyxig trelagerstårta täckt med vaniljkräm och ätbara guldornament.',
+    m8t:'Italiensk tiramisu', m8d:'Espresso-doppade ladyfingers med mascarponekräm och kakao.',
+    m9t:'Lyxiga chokladtryfflar', m9d:'En ask med 16 tryfflar – mocka, apelsin, mandel och saltad kola.',
+
+    showEyebrow:'The Délati Way',
+    showTitle:'Varför <span class="accent">Délati</span>?',
+    showLead:'Tre pelare som gör varje tugga till en oförglömlig upplevelse.',
+    sh1t:'Autentiska recept', sh1p:'Recept som gått i arv genom generationer med en modern touch från våra världsklasskockar.',
+    sh2t:'Noga utvalda ingredienser', sh2p:'Aleppo-pistaschnötter, smör från Normandie, belgisk choklad, vanilj från Madagaskar.',
+    sh3t:'Förpackningar som hedrar dig', sh3p:'Varje ask förpackas med konstnärlig omsorg — ett konstverk värdigt varje tillfälle.',
+
+    galEyebrow:'Galleri',
+    galTitle:'Stunder från <span class="accent">Délati</span>',
+    galLead:'Upptäck vår lyxiga värld genom bilder av våra sötsaker och vår boutique.',
+
+    revEyebrow:'Omdömen',
+    revTitle:'Ord från <span class="accent">våra gäster</span>',
+    revLead:'Vi är hedrade av ert förtroende — här är några av våra favoritord.',
+    rev1:'"En exceptionell upplevelse. Baklavan är himmelsk och förpackningen värdig de finaste gåvor."', rev1av:'S', rev1n:'Sarah Al-Abdullah', rev1r:'Stamgäst',
+    rev2:'"Jag beställde Eid-tårtan från Délati och den var verkligen ett konstverk. Fantastisk smak."', rev2av:'M', rev2n:'Mohammed Al-Rashed', rev2r:'Ny kund',
+    rev3:'"Deras macarons är i klass med Paris finaste, och kunafan smakar som min mormors."', rev3av:'L', rev3n:'Lama Al-Shammari', rev3r:'Efterrättsälskare',
+
+    conEyebrow:'Kontakt',
+    conTitle:'Boka <span class="accent">ditt bord</span> eller beställ nu',
+    conLead:'Kontakta oss för att boka ett bord eller beställa dina favoritsötsaker för vilket tillfälle som helst.',
+    conInfoTitle:'Låt oss <span class="accent">träffas</span>',
+    conInfoLead:'Vårt team är redo att tjäna dig hela veckan. Besök oss eller kontakta oss som du föredrar.',
+    conAddress:'Adress', conAddressVal:'Prins Mohammed bin Abdulaziz-gatan, Al-Hamra, Riyadh',
+    conPhone:'Telefon', conEmail:'E-post', conHours:'Öppettider',
+    conHoursVal:'Lör – Tor: 09:00 – 24:00<br>Fredag: 14:00 – 24:00',
+    formTitle:'Skicka din beställning', formLead:'Vi svarar under öppettider så snart som möjligt.',
+    fName:'Fullständigt namn', fPhone:'Mobilnummer', fEmail:'E-postadress', fType:'Typ av förfrågan', fMsg:'Detaljer', fSubmit:'Skicka',
+    fTypes:['Bordsbokning','Beställning av sötsaker','Festtårta','Företagsbeställning','Allmän förfrågan'],
+    formAlert:'Tack! Vi kontaktar dig snart.',
+    copy:'© 2026 Délati — Alla rättigheter förbehållna. Skapat med passion i Riyadh.'
+  }
+};
+
+function setLang(lang){
+  const t = I18N[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = t.dir;
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const k = el.dataset.i18n;
+    if(t[k]!==undefined) el.textContent = t[k];
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(el=>{
+    const k = el.dataset.i18nHtml;
+    if(t[k]!==undefined) el.innerHTML = t[k];
+  });
+  // Form select
+  const sel = document.getElementById('fSelect');
+  if(sel){
+    sel.innerHTML = '';
+    t.fTypes.forEach(opt=>{
+      const o = document.createElement('option');
+      o.textContent = opt; sel.appendChild(o);
+    });
+  }
+  // Lang menu active state
+  document.querySelectorAll('#langMenu button').forEach(b=>{
+    b.classList.toggle('active', b.dataset.lang===lang);
+  });
+  localStorage.setItem('delati_lang', lang);
+}
+
+/* ================= THEME ================= */
+function setTheme(theme){
+  document.documentElement.setAttribute('data-theme', theme);
+  localStorage.setItem('delati_theme', theme);
+  if(window._heroScene) window._heroScene.updateTheme(theme);
+}
+
+/* ================= INIT ================= */
+const savedLang = localStorage.getItem('delati_lang') || 'ar';
+const savedTheme = localStorage.getItem('delati_theme') || 'light';
+setTheme(savedTheme);
+setLang(savedLang);
+
+document.getElementById('themeBtn').addEventListener('click', ()=>{
+  const cur = document.documentElement.getAttribute('data-theme');
+  setTheme(cur==='light' ? 'dark' : 'light');
+});
+
+const langBtn = document.getElementById('langBtn');
+const langMenu = document.getElementById('langMenu');
+langBtn.addEventListener('click', e=>{
+  e.stopPropagation();
+  langMenu.classList.toggle('open');
+});
+document.addEventListener('click', ()=> langMenu.classList.remove('open'));
+langMenu.querySelectorAll('button').forEach(b=>{
+  b.addEventListener('click', ()=>{
+    setLang(b.dataset.lang);
+    langMenu.classList.remove('open');
+  });
+});
+
+// Mobile menu
+const toggle = document.getElementById('menuToggle');
+const nav = document.getElementById('primaryNav');
+toggle.addEventListener('click', ()=> nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=> a.addEventListener('click', ()=> nav.classList.remove('open')));
+
+// Menu filter
+document.querySelectorAll('.tab').forEach(tab=>{
+  tab.addEventListener('click', ()=>{
+    document.querySelectorAll('.tab').forEach(t=> t.classList.remove('active'));
+    tab.classList.add('active');
+    const cat = tab.dataset.cat;
+    document.querySelectorAll('#menuGrid .item').forEach(item=>{
+      item.style.display = (cat==='all' || item.dataset.cat===cat) ? '' : 'none';
+    });
+  });
+});
+
+// Reveal on scroll
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el=> io.observe(el));
+
+// Image lazy effect — remove shimmer when loaded
+document.querySelectorAll('img.lazy').forEach(img=>{
+  img.addEventListener('load', ()=> img.classList.remove('lazy'));
+  img.addEventListener('error', ()=> img.classList.remove('lazy'));
+});
+
+// Contact form
+document.getElementById('contactForm').addEventListener('submit', e=>{
+  e.preventDefault();
+  alert(I18N[document.documentElement.lang].formAlert);
+  e.target.reset();
+});
+
+/* ================= 3D HERO SCENE ================= */
+(function init3D(){
+  const canvas = document.getElementById('heroCanvas');
+  if(!canvas || !window.THREE) return;
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 100);
+  camera.position.set(0, 1.8, 5.5);
+
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias:true, alpha:true });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+  function sizeRenderer(){
+    const w = canvas.clientWidth;
+    const h = canvas.clientHeight;
+    renderer.setSize(w, h, false);
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+  }
+
+  // Lights
+  const ambient = new THREE.AmbientLight(0xffffff, 0.45);
+  scene.add(ambient);
+  const key = new THREE.DirectionalLight(0xffd9a0, 1.4);
+  key.position.set(3, 5, 4);
+  scene.add(key);
+  const rim = new THREE.DirectionalLight(0xc9a24a, 0.9);
+  rim.position.set(-4, 2, -3);
+  scene.add(rim);
+  const fill = new THREE.PointLight(0xffe7b3, 0.8, 20);
+  fill.position.set(0, 3, 3);
+  scene.add(fill);
+
+  // Group for whole cake
+  const group = new THREE.Group();
+  scene.add(group);
+
+  // Plate
+  const plateGeo = new THREE.CylinderGeometry(2.2, 2.3, 0.12, 64);
+  const plateMat = new THREE.MeshStandardMaterial({
+    color:0xfff8ea, metalness:0.3, roughness:0.4,
+    emissive:0x111111, emissiveIntensity:0.05
+  });
+  const plate = new THREE.Mesh(plateGeo, plateMat);
+  plate.position.y = -0.85;
+  group.add(plate);
+
+  // Cake layers
+  function makeLayer(radius, height, color, y){
+    const geo = new THREE.CylinderGeometry(radius, radius, height, 64);
+    const mat = new THREE.MeshStandardMaterial({
+      color, metalness:0.25, roughness:0.55,
+      emissive:color, emissiveIntensity:0.06
+    });
+    const m = new THREE.Mesh(geo, mat);
+    m.position.y = y;
+    group.add(m);
+    return m;
+  }
+  const base = makeLayer(1.6, 0.7, 0x3a2418, -0.45);   // chocolate base
+  const mid  = makeLayer(1.25, 0.55, 0xf7efe1, 0.15);  // cream
+  const top  = makeLayer(0.85, 0.45, 0xc9a24a, 0.6);   // gold
+
+  // Drip on cream layer (a torus-ish band)
+  const bandGeo = new THREE.TorusGeometry(1.25, 0.06, 24, 80);
+  const bandMat = new THREE.MeshStandardMaterial({color:0xa07e2e, metalness:0.7, roughness:0.3});
+  const band = new THREE.Mesh(bandGeo, bandMat);
+  band.rotation.x = Math.PI/2;
+  band.position.y = -0.13;
+  group.add(band);
+
+  // Top sphere (cherry/truffle)
+  const cherryGeo = new THREE.SphereGeometry(0.28, 32, 32);
+  const cherryMat = new THREE.MeshStandardMaterial({
+    color:0x5a3826, metalness:0.4, roughness:0.35,
+    emissive:0x2a1810, emissiveIntensity:0.2
+  });
+  const cherry = new THREE.Mesh(cherryGeo, cherryMat);
+  cherry.position.y = 1.1;
+  group.add(cherry);
+
+  // Macarons floating around
+  const macarons = [];
+  const macColors = [0xd9b86a, 0xf7efe1, 0xa07e2e, 0xc9a24a, 0xefe3cc];
+  for(let i=0; i<6; i++){
+    const macGroup = new THREE.Group();
+    const shellGeo = new THREE.CylinderGeometry(0.25, 0.25, 0.08, 24);
+    const shellMat = new THREE.MeshStandardMaterial({color:macColors[i%macColors.length], roughness:0.55, metalness:0.2});
+    const s1 = new THREE.Mesh(shellGeo, shellMat);
+    const s2 = new THREE.Mesh(shellGeo, shellMat);
+    const filling = new THREE.Mesh(
+      new THREE.CylinderGeometry(0.22, 0.22, 0.05, 24),
+      new THREE.MeshStandardMaterial({color:0xfff8ea, roughness:0.6})
+    );
+    s1.position.y = 0.065; s2.position.y = -0.065;
+    macGroup.add(s1, filling, s2);
+
+    const angle = (i / 6) * Math.PI * 2;
+    const radius = 2.6;
+    macGroup.position.set(Math.cos(angle)*radius, Math.sin(i*1.7)*0.6 + 0.3, Math.sin(angle)*radius);
+    macGroup.userData = { baseAngle: angle, radius, ySpeed: 0.6 + i*0.15, yOffset: i*0.5 };
+    scene.add(macGroup);
+    macarons.push(macGroup);
+  }
+
+  // Background — a subtle ring
+  const ringGeo = new THREE.RingGeometry(3.5, 3.55, 64);
+  const ringMat = new THREE.MeshBasicMaterial({color:0xc9a24a, transparent:true, opacity:0.25, side:THREE.DoubleSide});
+  const ring = new THREE.Mesh(ringGeo, ringMat);
+  ring.rotation.x = -Math.PI/2;
+  ring.position.y = -0.92;
+  scene.add(ring);
+
+  // Mouse interaction
+  let mouseX = 0, mouseY = 0;
+  let dragging = false, lastX = 0, dragOffset = 0;
+  canvas.addEventListener('mousemove', e=>{
+    const r = canvas.getBoundingClientRect();
+    mouseX = ((e.clientX - r.left) / r.width - 0.5);
+    mouseY = ((e.clientY - r.top) / r.height - 0.5);
+  });
+  canvas.addEventListener('mousedown', e=>{ dragging=true; lastX = e.clientX; });
+  window.addEventListener('mouseup', ()=> dragging=false);
+  window.addEventListener('mousemove', e=>{
+    if(!dragging) return;
+    dragOffset += (e.clientX - lastX) * 0.005;
+    lastX = e.clientX;
+  });
+  // touch
+  canvas.addEventListener('touchstart', e=>{ if(e.touches[0]){dragging=true; lastX = e.touches[0].clientX;} }, {passive:true});
+  window.addEventListener('touchend', ()=> dragging=false);
+  window.addEventListener('touchmove', e=>{
+    if(!dragging || !e.touches[0]) return;
+    dragOffset += (e.touches[0].clientX - lastX) * 0.005;
+    lastX = e.touches[0].clientX;
+  }, {passive:true});
+
+  // Theme update
+  const themeApi = {
+    updateTheme(theme){
+      if(theme === 'dark'){
+        scene.background = null;
+        ambient.intensity = 0.35;
+        key.color.setHex(0xffd9a0); key.intensity = 1.1;
+        rim.intensity = 1.3;
+        plateMat.color.setHex(0x2a2018); plateMat.emissiveIntensity = 0.1;
+      } else {
+        scene.background = null;
+        ambient.intensity = 0.5;
+        key.intensity = 1.4;
+        rim.intensity = 0.9;
+        plateMat.color.setHex(0xfff8ea); plateMat.emissiveIntensity = 0.05;
+      }
+    }
+  };
+  window._heroScene = themeApi;
+  themeApi.updateTheme(document.documentElement.getAttribute('data-theme'));
+
+  // Animate
+  const clock = new THREE.Clock();
+  function animate(){
+    const t = clock.getElapsedTime();
+    group.rotation.y = t * 0.35 + dragOffset + mouseX * 0.4;
+    group.rotation.x = -0.08 + mouseY * 0.18;
+    group.position.y = Math.sin(t * 1.2) * 0.08;
+
+    cherry.position.y = 1.1 + Math.sin(t * 2) * 0.04;
+
+    macarons.forEach((m, i)=>{
+      const d = m.userData;
+      const a = d.baseAngle + t * 0.3;
+      m.position.x = Math.cos(a) * d.radius;
+      m.position.z = Math.sin(a) * d.radius;
+      m.position.y = Math.sin(t * d.ySpeed + d.yOffset) * 0.5 + 0.3;
+      m.rotation.y = t * 0.5 + i;
+      m.rotation.z = Math.sin(t + i) * 0.2;
+    });
+
+    ring.rotation.z = t * 0.2;
+
+    renderer.render(scene, camera);
+    requestAnimationFrame(animate);
+  }
+
+  sizeRenderer();
+  window.addEventListener('resize', sizeRenderer);
+  animate();
+})();
+</script>
+
+</body>
+</html>
